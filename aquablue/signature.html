@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make Your Aqua Blue Email Signature</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #14407C;
+      font-family: Helvetica, Arial, sans-serif;
+      line-height: 1.45;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 700;
+      color: #14407C;
+      letter-spacing: -0.02em;
+    }
+    .lede {
+      margin: 0 0 32px;
+      color: #14407C;
+      font-size: 16px;
+    }
+    .layout {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+    }
+    .form-col { flex: 0 0 340px; width: 340px; }
+    .preview-col { flex: 1 1 auto; min-width: 0; }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: #14407C;
+      margin: 0 0 6px;
+    }
+    .field { margin: 0 0 18px; }
+    input[type="text"] {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #c5d0e0;
+      border-radius: 4px;
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      color: #14407C;
+      background: #fff;
+    }
+    input[type="text"]:focus {
+      outline: 2px solid #0544DF;
+      outline-offset: 1px;
+      border-color: #0544DF;
+    }
+    .hint {
+      margin: 6px 0 0;
+      font-size: 12px;
+      color: #5a6b82;
+    }
+    .fixed {
+      padding: 10px 12px;
+      background: #f4f7fb;
+      border: 1px solid #e3eaf2;
+      border-radius: 4px;
+      font-size: 15px;
+      color: #14407C;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin: 8px 0 12px;
+    }
+    button {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: 4px;
+      padding: 11px 16px;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: #0544DF;
+      color: #ffffff;
+      border: 1px solid #0544DF;
+    }
+    .btn-primary:hover { background: #0438b8; border-color: #0438b8; }
+    .btn-secondary {
+      background: #ffffff;
+      color: #14407C;
+      border: 1px solid #14407C;
+    }
+    .btn-secondary:hover { background: #f4f7fb; }
+    .status {
+      min-height: 20px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #0544DF;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 16px;
+      color: #14407C;
+    }
+    ol.steps {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 14px;
+    }
+    ol.steps li { margin: 0 0 8px; }
+    .note {
+      margin: 16px 0 0;
+      font-size: 13px;
+      color: #5a6b82;
+    }
+    .preview-label {
+      font-size: 13px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      color: #14407C;
+    }
+    .preview-frame {
+      border: 1px solid #e3eaf2;
+      background: #ffffff;
+      padding: 24px 16px;
+      overflow-x: auto;
+    }
+    #copy-sandbox {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    .instruct {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+      margin-top: 40px;
+    }
+    .instruct-col {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+    @media (max-width: 900px) {
+      .layout { display: block; }
+      .form-col { width: auto; flex: none; margin-bottom: 32px; }
+      .instruct { display: block; }
+      .instruct-col + .instruct-col { margin-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Make Your Aqua Blue Email Signature</h1>
+    <p class="lede">Fill in the details, then copy and paste your email signature into your email settings.</p>
+
+    <div class="layout">
+      <div class="form-col">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Name">
+        </div>
+        <div class="field">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" autocomplete="organization-title" placeholder="Title">
+        </div>
+        <div class="field">
+          <label for="mobile">Mobile number</label>
+          <input type="text" id="mobile" name="mobile" autocomplete="tel" placeholder="Number" inputmode="tel">
+          <p class="hint">Any format is fine. It will display as 864.555.1234. Leave blank to hide the Mobile line.</p>
+        </div>
+        <div class="field">
+          <label>Office number</label>
+          <div class="fixed">864.268.7508</div>
+          <p class="hint">The office number is the same for everyone.</p>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn-primary" id="copy-signature">Copy signature</button>
+        </div>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+
+      </div>
+
+      <div class="preview-col">
+        <div class="preview-label">Preview</div>
+        <div class="preview-frame" id="preview"></div>
+      </div>
+    </div>
+
+    <div class="instruct">
+      <div class="instruct-col">
+        <h2>Add it in Gmail</h2>
+        <ol class="steps">
+          <li>Fill in your info and click Copy signature.</li>
+          <li>In Gmail Settings, create a new signature.</li>
+          <li>Paste with Cmd+V or Ctrl+V.</li>
+          <li>Click Save Changes.</li>
+        </ol>
+      </div>
+      <div class="instruct-col">
+        <h2>Add it in Outlook</h2>
+        <ol class="steps">
+          <li>Fill in your info and click Copy signature.</li>
+          <li>In Outlook Settings, go to Accounts, then Signatures.</li>
+          <li>Add a signature and paste with Cmd+V or Ctrl+V.</li>
+          <li>Click Save.</li>
+        </ol>
+        <p class="note">Classic Outlook: File &gt; Options &gt; Mail &gt; Signatures on Windows, or Outlook &gt; Settings &gt; Signatures on a Mac.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="copy-sandbox" contenteditable="true" aria-hidden="true"></div>
+
+  <script>
+    (function () {
+      var ABSOLUTE_IMG_BASE = 'https://crgsignatures.com/aquablue/img';
+      var OFFICE_DISPLAY = '864.268.7508';
+      var OFFICE_TEL = '+18642687508';
+
+      var nameInput = document.getElementById('name');
+      var titleInput = document.getElementById('title');
+      var mobileInput = document.getElementById('mobile');
+      var previewEl = document.getElementById('preview');
+      var statusEl = document.getElementById('status');
+      var sandboxEl = document.getElementById('copy-sandbox');
+      var copySigBtn = document.getElementById('copy-signature');
+
+      var statusTimer = null;
+
+      function previewImgBase() {
+        var host = (window.location.hostname || '').replace(/^www\./, '').toLowerCase();
+        if (host === 'crgsignatures.com') return ABSOLUTE_IMG_BASE;
+        return 'img';
+      }
+
+      function escapeHtml(s) {
+        return String(s)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function digitsOnly(value) {
+        return String(value || '').replace(/\D/g, '');
+      }
+
+      function normalizeUsNumber(raw) {
+        var d = digitsOnly(raw);
+        if (d.length === 11 && d.charAt(0) === '1') d = d.slice(1);
+        return d;
+      }
+
+      function formatDisplayPhone(raw) {
+        var d = normalizeUsNumber(raw);
+        if (!d) return '';
+        if (d.length === 10) {
+          return d.slice(0, 3) + '.' + d.slice(3, 6) + '.' + d.slice(6);
+        }
+        if (d.length <= 3) return d;
+        if (d.length <= 6) return d.slice(0, 3) + '.' + d.slice(3);
+        return d.slice(0, 3) + '.' + d.slice(3, 6) + '.' + d.slice(6);
+      }
+
+      function formatTel(raw) {
+        var d = normalizeUsNumber(raw);
+        if (d.length === 10) return '+1' + d;
+        return '';
+      }
+
+      function contactBlock(mobileRaw) {
+        var html =
+          '            <!-- Contact Block -->\n' +
+          '            <span style="font-family: \'Arial Black\', Helvetica, Arial, sans-serif; font-weight: 900; color: #0542DF;">Office:</span><span style="font-family: Helvetica, Arial, sans-serif; font-weight: bold; color: #0542DF;"> </span><a href="tel:' + OFFICE_TEL + '" style="font-family: Helvetica, Arial, sans-serif; font-weight: bold; color: #14407C; text-decoration: none;">' + OFFICE_DISPLAY + '</a>';
+        if (String(mobileRaw || '').trim() !== '') {
+          var display = formatDisplayPhone(mobileRaw);
+          var tel = formatTel(mobileRaw);
+          var numberHtml = tel
+            ? '<a href="tel:' + tel + '" style="font-family: Helvetica, Arial, sans-serif; font-weight: bold; color: #14407C; text-decoration: none;">' + escapeHtml(display) + '</a>'
+            : '<span style="font-family: Helvetica, Arial, sans-serif; font-weight: bold; color: #14407C;">' + escapeHtml(display) + '</span>';
+          html +=
+            '<br>\n' +
+            '            <span style="font-family: \'Arial Black\', Helvetica, Arial, sans-serif; font-weight: 900; color: #0542DF;">Mobile:</span><span style="font-family: Helvetica, Arial, sans-serif; font-weight: bold; color: #0542DF;"> </span>' + numberHtml;
+        }
+        return html;
+      }
+
+      function buildSignature(imgBase, fields) {
+        var name = escapeHtml((fields.name || '').trim());
+        var title = escapeHtml((fields.title || '').trim());
+        return (
+          '<table cellpadding="0" cellspacing="0" border="0" style="width: 430px; border: none; font-family: Helvetica, Arial, sans-serif;">\n' +
+          '  <tr>\n' +
+          '    <td width="160" style="width: 160px; vertical-align: top; padding-top: 24px; padding-right: 12px; padding-left: 8px;">\n' +
+          '      <!-- Logo -->\n' +
+          '      <a href="https://aquabluepools.com" style="text-decoration: none;">\n' +
+          '        <img src="' + imgBase + '/logo.png" width="139" height="56" alt="Aqua Blue Pools and Spas" style="display: block; border: 0; outline: none;">\n' +
+          '      </a>\n' +
+          '      <!-- Social Icons -->\n' +
+          '      <table cellpadding="0" cellspacing="0" border="0" width="139" style="width: 139px; margin-top: 18px;">\n' +
+          '        <tr>\n' +
+          '          <td style="text-align: center;">\n' +
+          '            <table cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#0545DF" style="background-color: #0545DF; border-radius: 18px;">\n' +
+          '              <tr>\n' +
+          '                <td bgcolor="#0545DF" style="background-color: #0545DF; border-radius: 18px; padding: 6px 18px;">\n' +
+          '                  <table cellpadding="0" cellspacing="0" border="0">\n' +
+          '                    <tr>\n' +
+          '                      <td style="padding-right: 12px;">\n' +
+          '                        <a href="https://www.instagram.com/aquabluepoolsandspas/" style="text-decoration: none;">\n' +
+          '                          <img src="' + imgBase + '/instagram.png" width="14" height="14" alt="Instagram" style="display: block; border: 0; outline: none;">\n' +
+          '                        </a>\n' +
+          '                      </td>\n' +
+          '                      <td>\n' +
+          '                        <a href="https://www.facebook.com/aquabluepoolsinc" style="text-decoration: none;">\n' +
+          '                          <img src="' + imgBase + '/facebook.png" width="14" height="14" alt="Facebook" style="display: block; border: 0; outline: none;">\n' +
+          '                        </a>\n' +
+          '                      </td>\n' +
+          '                    </tr>\n' +
+          '                  </table>\n' +
+          '                </td>\n' +
+          '              </tr>\n' +
+          '            </table>\n' +
+          '          </td>\n' +
+          '        </tr>\n' +
+          '      </table>\n' +
+          '    </td>\n' +
+          '    <td width="3" style="width: 3px; vertical-align: top; padding-top: 20px;">\n' +
+          '      <table cellpadding="0" cellspacing="0" border="0" width="3" bgcolor="#1260A4" style="width: 3px; background-color: #1260A4;">\n' +
+          '        <tr>\n' +
+          '          <td width="3" height="96" bgcolor="#1260A4" style="width: 3px; height: 96px; font-size: 0; line-height: 0; background-color: #1260A4;">&nbsp;</td>\n' +
+          '        </tr>\n' +
+          '      </table>\n' +
+          '    </td>\n' +
+          '    <td width="267" style="width: 267px; vertical-align: top; padding-left: 16px; padding-right: 8px;">\n' +
+          '      <table cellpadding="0" cellspacing="0" border="0" style="width: 100%; font-family: Helvetica, Arial, sans-serif;">\n' +
+          '        <tr>\n' +
+          '          <td style="font-family: \'Arial Black\', Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 900; color: #14427E; line-height: 22px; padding: 0 0 4px 0;">\n' +
+          '            <!-- Name -->\n' +
+          '            ' + name + '\n' +
+          '          </td>\n' +
+          '        </tr>\n' +
+          '        <tr>\n' +
+          '          <td style="font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-weight: bold; color: #0544DF; line-height: 18px; padding: 0 0 4px 0;">\n' +
+          '            <!-- Title -->\n' +
+          '            ' + title + '\n' +
+          '          </td>\n' +
+          '        </tr>\n' +
+          '        <tr>\n' +
+          '          <td style="padding: 0 0 6px 0; font-size: 0; line-height: 0;">\n' +
+          '            <img src="' + imgBase + '/wave.png" width="142" height="10" alt="Wave" style="display: block; border: 0; outline: none;">\n' +
+          '          </td>\n' +
+          '        </tr>\n' +
+          '        <tr>\n' +
+          '          <td style="font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 18px; padding: 0 0 16px 0;">\n' +
+          contactBlock(fields.mobile) + '\n' +
+          '          </td>\n' +
+          '        </tr>\n' +
+          '        <tr>\n' +
+          '          <td style="font-family: \'Arial Narrow\', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: bold; letter-spacing: 0.08em; color: #14427E; line-height: 16px; padding: 0;">\n' +
+          '            <!-- Website -->\n' +
+          '            <a href="https://aquabluepools.com" style="font-family: \'Arial Narrow\', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: bold; letter-spacing: 0.08em; color: #14427E; text-decoration: none;">AQUABLUEPOOLS.COM</a>\n' +
+          '          </td>\n' +
+          '        </tr>\n' +
+          '      </table>\n' +
+          '    </td>\n' +
+          '  </tr>\n' +
+          '</table>'
+        );
+      }
+
+      function currentFields() {
+        return {
+          name: nameInput.value,
+          title: titleInput.value,
+          mobile: mobileInput.value
+        };
+      }
+
+      function buildPlainText(fields) {
+        var lines = [];
+        var name = (fields.name || '').trim();
+        var title = (fields.title || '').trim();
+        if (name) lines.push(name);
+        if (title) lines.push(title);
+        lines.push('Office: ' + OFFICE_DISPLAY);
+        if (String(fields.mobile || '').trim() !== '') {
+          lines.push('Mobile: ' + formatDisplayPhone(fields.mobile));
+        }
+        lines.push('https://aquabluepools.com');
+        return lines.join('\n');
+      }
+
+      function renderPreview() {
+        var f = currentFields();
+        previewEl.innerHTML = buildSignature(previewImgBase(), {
+          name: f.name.trim() || 'Name',
+          title: f.title.trim() || 'Title',
+          mobile: f.mobile.trim() || '864.555.1234'
+        });
+      }
+
+      function getCopyHtml() {
+        return buildSignature(ABSOLUTE_IMG_BASE, currentFields());
+      }
+
+      function showCopied() {
+        statusEl.textContent = 'Copied!';
+        if (statusTimer) clearTimeout(statusTimer);
+        statusTimer = setTimeout(function () {
+          statusEl.textContent = '';
+        }, 2000);
+      }
+
+      function fallbackSelectCopy(html, asPlain) {
+        if (asPlain) {
+          var ta = document.createElement('textarea');
+          ta.value = html;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'absolute';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, ta.value.length);
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          return ok;
+        }
+        sandboxEl.innerHTML = html;
+        sandboxEl.focus();
+        var range = document.createRange();
+        range.selectNodeContents(sandboxEl);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        var copied = document.execCommand('copy');
+        sel.removeAllRanges();
+        sandboxEl.innerHTML = '';
+        return copied;
+      }
+
+      function copyRich() {
+        var html = getCopyHtml();
+        var plain = buildPlainText(currentFields());
+        if (navigator.clipboard && window.ClipboardItem) {
+          var item = new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          });
+          navigator.clipboard.write([item]).then(showCopied).catch(function () {
+            if (fallbackSelectCopy(html, false)) showCopied();
+            else statusEl.textContent = 'Copy failed. Select the preview and copy it manually.';
+          });
+          return;
+        }
+        if (fallbackSelectCopy(html, false)) showCopied();
+        else statusEl.textContent = 'Copy failed. Select the preview and copy it manually.';
+      }
+
+      function copyHtmlCode() {
+        var html = getCopyHtml();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(html).then(showCopied).catch(function () {
+            if (fallbackSelectCopy(html, true)) showCopied();
+            else statusEl.textContent = 'Copy failed. Use Copy signature instead.';
+          });
+          return;
+        }
+        if (fallbackSelectCopy(html, true)) showCopied();
+        else statusEl.textContent = 'Copy failed. Use Copy signature instead.';
+      }
+
+      function applyQueryParams() {
+        var params = new URLSearchParams(window.location.search);
+        if (params.has('name')) nameInput.value = params.get('name') || '';
+        if (params.has('title')) titleInput.value = params.get('title') || '';
+        if (params.has('mobile')) mobileInput.value = params.get('mobile') || '';
+      }
+
+      nameInput.addEventListener('input', renderPreview);
+      titleInput.addEventListener('input', renderPreview);
+      mobileInput.addEventListener('input', renderPreview);
+      copySigBtn.addEventListener('click', copyRich);
+
+
+      applyQueryParams();
+      renderPreview();
+
+      window.__abp = {
+        ABSOLUTE_IMG_BASE: ABSOLUTE_IMG_BASE,
+        previewImgBase: previewImgBase,
+        buildSignature: buildSignature,
+        getCopyHtml: getCopyHtml,
+        formatDisplayPhone: formatDisplayPhone,
+        formatTel: formatTel,
+        currentFields: currentFields,
+        renderPreview: renderPreview
+      };
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# WordPress core and server files (WP Engine has these)
+/wp-*.php
+/wp-admin/
+/wp-includes/
+/wp-content/
+/index.php
+/xmlrpc.php
+/license.txt
+/readme.html
+/local-xdebuginfo.php
+/.htaccess
+/.wpe-pull-ignore
+/.wpe-push-ignore
+/_wpeprivate/
+# junk
+/untitled file
+/untitled folder
+.DS_Store
