@@ -1,0 +1,49 @@
+{
+  "id": "crg",
+  "name": "CRG",
+  "baseUrl": "https://crgsignatures.com/crg",
+  "website": "https://CommunicatingResultsGroup.com",
+  "fields": [
+    "name",
+    "title"
+  ],
+  "templateFile": "template.html",
+  "sample": {
+    "name": "Shawn Stom",
+    "title": "Art Director",
+    "slug": "shawn"
+  },
+  "assets": [
+    "logo2.png",
+    "phone.png",
+    "pin.png",
+    "web.png"
+  ],
+  "push": {
+    "client": "crg",
+    "path": "/push",
+    "label": "WP Engine and GitHub"
+  },
+  "photo": null,
+  "headshot": null,
+  "warnings": [],
+  "exclude": [],
+  "pathFixes": [
+    [
+      "img/logo2.png",
+      "https://crgsignatures.com/crg/img/logo2.png"
+    ],
+    [
+      "img/phone.png",
+      "https://crgsignatures.com/crg/img/phone.png"
+    ],
+    [
+      "img/web.png",
+      "https://crgsignatures.com/crg/img/web.png"
+    ],
+    [
+      "img/pin.png",
+      "https://crgsignatures.com/crg/img/pin.png"
+    ]
+  ]
+}
